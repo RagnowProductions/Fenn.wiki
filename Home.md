@@ -1,2 +1,2 @@
 # Welcome to the Fenn wiki!
-With Fenn, we can do many things such as coding video games, websites, antiviruses, and much more.
+With Fenn, we can do many things such as coding video games, websites, antiviruses, and much more. Fenn is a C/JavaScript-like programming language that is kind of hard to use, but once you get used to the commands, it’s very easy.
